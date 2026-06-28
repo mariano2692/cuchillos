@@ -1,0 +1,18 @@
+.volver { display: inline-block; margin-bottom: 1.5rem; color: #666; font-weight: 500; }
+.volver:hover { color: #1a1a1a; }
+
+.detalle-content { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+
+.detalle-img { width: 100%; border-radius: 16px; object-fit: cover; max-height: 450px; }
+
+.categoria { font-size: 0.8rem; text-transform: uppercase; color: #888; font-weight: 600; }
+.detalle-info h1 { font-size: 2rem; font-weight: 800; margin: 0.5rem 0 1rem; }
+.descripcion { color: #555; line-height: 1.7; margin-bottom: 1.5rem; }
+
+.specs { list-style: none; margin-bottom: 1.5rem; }
+.specs li { padding: 0.4rem 0; border-bottom: 1px solid #eee; }
+
+.precio-accion { display: flex; align-items: center; gap: 1.5rem; }
+.precio { font-size: 2rem; font-weight: 800; }
+
+@media (max-width: 700px) { .detalle-content { grid-template-columns: 1fr; } }

@@ -1,0 +1,15 @@
+<div class="card">
+  <img [src]="cuchillo.imagen" [alt]="cuchillo.nombre" class="card-img" />
+  <div class="card-body">
+    <span class="categoria">{{ cuchillo.categoria }}</span>
+    <h3 class="card-title">{{ cuchillo.nombre }}</h3>
+    <p class="card-desc">{{ cuchillo.descripcion }}</p>
+    <div class="card-footer">
+      <span class="precio">${{ cuchillo.precio }}</span>
+      <div class="card-actions">
+        <a [routerLink]="['/catalogo', cuchillo.id]" class="btn btn-outline">Ver detalle</a>
+        <button class="btn btn-primary" (click)="agregar()">Agregar</button>
+      </div>
+    </div>
+  </div>
+</div>

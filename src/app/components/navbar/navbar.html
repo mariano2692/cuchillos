@@ -1,0 +1,12 @@
+<nav class="navbar">
+  <a class="navbar-brand" routerLink="/home">🔪 Cuchillería</a>
+  <div class="nav-links">
+    <a routerLink="/home" routerLinkActive="active">Inicio</a>
+    <a routerLink="/catalogo" routerLinkActive="active">Catálogo</a>
+    <a routerLink="/admin" routerLinkActive="active">Admin</a>
+    <a routerLink="/carrito" routerLinkActive="active" class="carrito-link">
+      🛒 Carrito
+      <span *ngIf="cantidadCarrito > 0" class="badge">{{ cantidadCarrito }}</span>
+    </a>
+  </div>
+</nav>

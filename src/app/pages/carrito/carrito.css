@@ -1,0 +1,17 @@
+.carrito-page h1 { font-size: 2rem; font-weight: 800; margin-bottom: 2rem; }
+
+.carrito-vacio { text-align: center; padding: 4rem; }
+.carrito-vacio p { font-size: 1.2rem; color: #666; margin-bottom: 1.5rem; }
+
+.carrito-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.2rem 1.5rem;
+  margin-top: 1rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+}
+.total { font-size: 1.3rem; }
+.carrito-acciones { display: flex; gap: 1rem; }

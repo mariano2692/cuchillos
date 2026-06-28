@@ -1,0 +1,14 @@
+<div class="carrito-item">
+  <img [src]="item.cuchillo.imagen" [alt]="item.cuchillo.nombre" class="item-img" />
+  <div class="item-info">
+    <h4>{{ item.cuchillo.nombre }}</h4>
+    <p class="item-precio">${{ item.cuchillo.precio }} c/u</p>
+  </div>
+  <div class="item-cantidad">
+    <span>x{{ item.cantidad }}</span>
+  </div>
+  <div class="item-subtotal">
+    ${{ item.cuchillo.precio * item.cantidad }}
+  </div>
+  <button class="btn-eliminar" (click)="onEliminar()">✕</button>
+</div>

@@ -1,0 +1,21 @@
+<div class="catalogo-header">
+  <h1>Catálogo</h1>
+</div>
+
+<div *ngIf="mensaje" class="toast">{{ mensaje }}</div>
+
+<div *ngIf="cargando" class="loading">Cargando cuchillos...</div>
+
+<div *ngIf="error" class="error">No se pudo cargar el catálogo. Intentá más tarde.</div>
+
+<div *ngIf="!cargando && !error" class="catalogo-grid">
+  <app-cuchillo-card
+    *ngFor="let cuchillo of cuchillos"
+    [cuchillo]="cuchillo"
+    (agregarAlCarrito)="agregarAlCarrito($event)">
+  </app-cuchillo-card>
+</div>
+
+<div *ngIf="!cargando && !error && cuchillos.length === 0" class="vacio">
+  No hay cuchillos disponibles.
+</div>

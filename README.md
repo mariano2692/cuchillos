@@ -1,59 +1,26 @@
-# Cuchillos
+# Cuchillería Online
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.17.
+Aplicación web desarrollada en Angular para el Trabajo Práctico Final del Seminario Angular 2026.
 
-## Development server
+## Descripción
 
-To start a local development server, run:
+El proyecto simula una tienda online de cuchillos. Permite navegar el catálogo de productos, ver el detalle de cada cuchillo, agregar items al carrito y administrar el stock desde un panel de administración.
 
-```bash
-ng serve
-```
+Los datos se consumen desde una API externa creada con MockAPI.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Funcionalidades
 
-## Code scaffolding
+- Catálogo de cuchillos con imagen, nombre y precio
+- Detalle individual de cada producto
+- Carrito de compras
+- Panel de administración con alta, edición y eliminación de productos
+- Formulario reactivo con validaciones en el admin
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Datos del estudiante
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+| Campo | Dato |
+|---|---|
+| Nombre y Apellido | Mariano Alberto Menendez |
+| DNI | 36608269 |
+| Email | mmenendez@alumnos.exa.unicen.edu.ar |
+| Sede | Tandil |

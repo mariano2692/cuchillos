@@ -1,0 +1,18 @@
+<section class="hero">
+  <div class="hero-content">
+    <h1>Cuchillería Artesanal</h1>
+    <p>Los mejores cuchillos para cocina, caza y colección</p>
+    <a routerLink="/catalogo" class="btn btn-primary btn-large">Ver catálogo</a>
+  </div>
+</section>
+
+<section class="categorias">
+  <h2>Categorías</h2>
+  <div class="categorias-grid">
+    <div class="categoria-card" *ngFor="let cat of categorias">
+      <span class="cat-icono">{{ cat.icono }}</span>
+      <h3>{{ cat.nombre }}</h3>
+      <p>{{ cat.descripcion }}</p>
+    </div>
+  </div>
+</section>

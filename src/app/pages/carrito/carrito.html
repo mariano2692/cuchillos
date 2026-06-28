@@ -1,0 +1,26 @@
+<div class="carrito-page">
+  <h1>Carrito de compras</h1>
+
+  <div *ngIf="items.length === 0" class="carrito-vacio">
+    <p>Tu carrito está vacío.</p>
+    <a routerLink="/catalogo" class="btn btn-primary">Ver catálogo</a>
+  </div>
+
+  <div *ngIf="items.length > 0">
+    <app-carrito-item
+      *ngFor="let item of items"
+      [item]="item"
+      (eliminar)="eliminar($event)">
+    </app-carrito-item>
+
+    <div class="carrito-footer">
+      <div class="total">
+        <strong>Total: ${{ total }}</strong>
+      </div>
+      <div class="carrito-acciones">
+        <button class="btn btn-outline" (click)="vaciar()">Vaciar carrito</button>
+        <button class="btn btn-primary">Finalizar compra</button>
+      </div>
+    </div>
+  </div>
+</div>
